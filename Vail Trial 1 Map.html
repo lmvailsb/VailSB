@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_75fd4c82bbae01692f5415e598697ee9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+<div style="
+position: fixed; 
+bottom: 50px; left: 50px; width: 150px; height: 100px; 
+background-color: white; z-index:9999; font-size:14px;
+border:2px solid grey; border-radius:5px; padding: 10px;">
+<b>Legend</b><br>
+<span style="color:blue;">&#9679;</span> On-Mountain<br>
+<span style="color:green;">&#9679;</span> Base-Area<br>
+<span style="color:red;">&#9679;</span> Village / Nightlife
+</div>
+    
+            <div class="folium-map" id="map_75fd4c82bbae01692f5415e598697ee9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_75fd4c82bbae01692f5415e598697ee9 = L.map(
+                "map_75fd4c82bbae01692f5415e598697ee9",
+                {
+                    center: [39.6403, -106.3742],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 13,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9e76961e06e2a567edeb42c44293f7f2 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_9e76961e06e2a567edeb42c44293f7f2.addTo(map_75fd4c82bbae01692f5415e598697ee9);
+        
+    
+            var marker_133217121b3c30bcf9448902583a6a8f = L.marker(
+                [39.6332, -106.3598],
+                {}
+            ).addTo(map_75fd4c82bbae01692f5415e598697ee9);
+        
+    
+            var icon_19b28e7eef1cbacf2aa2481421e5d5cd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_133217121b3c30bcf9448902583a6a8f.setIcon(icon_19b28e7eef1cbacf2aa2481421e5d5cd);
+        
+    
+        var popup_3b3a0fcd3c56704ab02326b88ec7d4bc = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_477630f622d830a75531b43f782108e6 = $(`<div id="html_477630f622d830a75531b43f782108e6" style="width: 100.0%; height: 100.0%;"><b>Mid Vail - Powerline Pub</b><br>On-mountain; après cocktails; 2-4:30 PM</div>`)[0];
+                popup_3b3a0fcd3c56704ab02326b88ec7d4bc.setContent(html_477630f622d830a75531b43f782108e6);
+            
+        
+
+        marker_133217121b3c30bcf9448902583a6a8f.bindPopup(popup_3b3a0fcd3c56704ab02326b88ec7d4bc)
+        ;
+
+        
+    
+    
+            var marker_adb26d0769e8106e2d79624f0acbb6df = L.marker(
+                [39.637, -106.3565],
+                {}
+            ).addTo(map_75fd4c82bbae01692f5415e598697ee9);
+        
+    
+            var icon_26b90a1e342d510acd544cc3ebd91e7b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_adb26d0769e8106e2d79624f0acbb6df.setIcon(icon_26b90a1e342d510acd544cc3ebd91e7b);
+        
+    
+        var popup_b685dae741f91e86845a58b7538b9ab7 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_b312d6390707cd3dbc1d3cc657435e16 = $(`<div id="html_b312d6390707cd3dbc1d3cc657435e16" style="width: 100.0%; height: 100.0%;"><b>Two Elk Lodge</b><br>On-mountain; casual drinks; 2:30-4:30 PM</div>`)[0];
+                popup_b685dae741f91e86845a58b7538b9ab7.setContent(html_b312d6390707cd3dbc1d3cc657435e16);
+            
+        
+
+        marker_adb26d0769e8106e2d79624f0acbb6df.bindPopup(popup_b685dae741f91e86845a58b7538b9ab7)
+        ;
+
+        
+    
+    
+            var marker_29dc2c1406b00e6f26146ede86d6722e = L.marker(
+                [39.6406, -106.3742],
+                {}
+            ).addTo(map_75fd4c82bbae01692f5415e598697ee9);
+        
+    
+            var icon_e5c8c0d9364676578b1dc22f47b15732 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_29dc2c1406b00e6f26146ede86d6722e.setIcon(icon_e5c8c0d9364676578b1dc22f47b15732);
+        
+    
+        var popup_442efe214250ef1148e0d2cc1c3aee5a = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_af190b8cd96a14ab92bb90b30cda9b95 = $(`<div id="html_af190b8cd96a14ab92bb90b30cda9b95" style="width: 100.0%; height: 100.0%;"><b>Express Lift Bar</b><br>Base-area; lively patio; 11-5 PM</div>`)[0];
+                popup_442efe214250ef1148e0d2cc1c3aee5a.setContent(html_af190b8cd96a14ab92bb90b30cda9b95);
+            
+        
+
+        marker_29dc2c1406b00e6f26146ede86d6722e.bindPopup(popup_442efe214250ef1148e0d2cc1c3aee5a)
+        ;
+
+        
+    
+    
+            var marker_01663d2b7c30db0f12d34955ac37602b = L.marker(
+                [39.644, -106.38],
+                {}
+            ).addTo(map_75fd4c82bbae01692f5415e598697ee9);
+        
+    
+            var icon_c291288de1c194256474c566762cc304 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_01663d2b7c30db0f12d34955ac37602b.setIcon(icon_c291288de1c194256474c566762cc304);
+        
+    
+        var popup_40b44197bcc5a17cb064651b244e70b9 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_ca24e7880eb70cc0eae7b330b896e9c7 = $(`<div id="html_ca24e7880eb70cc0eae7b330b896e9c7" style="width: 100.0%; height: 100.0%;"><b>Garfinkel's</b><br>Base-area; classic après; 2-5 PM</div>`)[0];
+                popup_40b44197bcc5a17cb064651b244e70b9.setContent(html_ca24e7880eb70cc0eae7b330b896e9c7);
+            
+        
+
+        marker_01663d2b7c30db0f12d34955ac37602b.bindPopup(popup_40b44197bcc5a17cb064651b244e70b9)
+        ;
+
+        
+    
+    
+            var marker_2a0c1956aa5a987f85117a6e10022240 = L.marker(
+                [39.643, -106.379],
+                {}
+            ).addTo(map_75fd4c82bbae01692f5415e598697ee9);
+        
+    
+            var icon_f3da9e21504e85266c4b19fc55a2b2a6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_2a0c1956aa5a987f85117a6e10022240.setIcon(icon_f3da9e21504e85266c4b19fc55a2b2a6);
+        
+    
+        var popup_402378bed37470e97421301998bf4df4 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_eb3503015a61fc5a7a31c5c36262e9d1 = $(`<div id="html_eb3503015a61fc5a7a31c5c36262e9d1" style="width: 100.0%; height: 100.0%;"><b>Tavern on the Square</b><br>Base-area; casual bar; 3-5 PM</div>`)[0];
+                popup_402378bed37470e97421301998bf4df4.setContent(html_eb3503015a61fc5a7a31c5c36262e9d1);
+            
+        
+
+        marker_2a0c1956aa5a987f85117a6e10022240.bindPopup(popup_402378bed37470e97421301998bf4df4)
+        ;
+
+        
+    
+    
+            var marker_27e3788901f8941dd166720bbf226626 = L.marker(
+                [39.6445, -106.378],
+                {}
+            ).addTo(map_75fd4c82bbae01692f5415e598697ee9);
+        
+    
+            var icon_cb801adb67629bbe0321cc1d2efb6752 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_27e3788901f8941dd166720bbf226626.setIcon(icon_cb801adb67629bbe0321cc1d2efb6752);
+        
+    
+        var popup_f9139c5d2a022701a199c45fa0a346ea = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_70df4e1434f17b74419b2e99cb3026e4 = $(`<div id="html_70df4e1434f17b74419b2e99cb3026e4" style="width: 100.0%; height: 100.0%;"><b>Revel Lounge @ The Hythe</b><br>Upscale cocktails; 3-6 PM</div>`)[0];
+                popup_f9139c5d2a022701a199c45fa0a346ea.setContent(html_70df4e1434f17b74419b2e99cb3026e4);
+            
+        
+
+        marker_27e3788901f8941dd166720bbf226626.bindPopup(popup_f9139c5d2a022701a199c45fa0a346ea)
+        ;
+
+        
+    
+    
+            var marker_ebff3c525d9388b61270e59df1562291 = L.marker(
+                [39.6428, -106.3802],
+                {}
+            ).addTo(map_75fd4c82bbae01692f5415e598697ee9);
+        
+    
+            var icon_b123d64418b7c4bbbef1c04f03daed70 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_ebff3c525d9388b61270e59df1562291.setIcon(icon_b123d64418b7c4bbbef1c04f03daed70);
+        
+    
+        var popup_fc3d508e27b73f73919a943104104650 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_4968d5d8c31c222dce2d9e4f4a38bed2 = $(`<div id="html_4968d5d8c31c222dce2d9e4f4a38bed2" style="width: 100.0%; height: 100.0%;"><b>Vail Chophouse</b><br>Base-area; après menu & music; 3-6 PM</div>`)[0];
+                popup_fc3d508e27b73f73919a943104104650.setContent(html_4968d5d8c31c222dce2d9e4f4a38bed2);
+            
+        
+
+        marker_ebff3c525d9388b61270e59df1562291.bindPopup(popup_fc3d508e27b73f73919a943104104650)
+        ;
+
+        
+    
+    
+            var marker_8248c523172518f6d9d5413ee9f83897 = L.marker(
+                [39.64, -106.372],
+                {}
+            ).addTo(map_75fd4c82bbae01692f5415e598697ee9);
+        
+    
+            var icon_52ac34641988931f0c4c615c0b29b5fa = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_8248c523172518f6d9d5413ee9f83897.setIcon(icon_52ac34641988931f0c4c615c0b29b5fa);
+        
+    
+        var popup_3442ab7405fbef063a94ee2f007409b2 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_c76c18e8a099abf4a1c6de8d7905d4e5 = $(`<div id="html_c76c18e8a099abf4a1c6de8d7905d4e5" style="width: 100.0%; height: 100.0%;"><b>Shakedown Bar</b><br>Village; live music & party; 5-8 PM</div>`)[0];
+                popup_3442ab7405fbef063a94ee2f007409b2.setContent(html_c76c18e8a099abf4a1c6de8d7905d4e5);
+            
+        
+
+        marker_8248c523172518f6d9d5413ee9f83897.bindPopup(popup_3442ab7405fbef063a94ee2f007409b2)
+        ;
+
+        
+    
+    
+            var marker_ee36c8365eb1b603172c2e7f6a6aeaf2 = L.marker(
+                [39.6395, -106.3715],
+                {}
+            ).addTo(map_75fd4c82bbae01692f5415e598697ee9);
+        
+    
+            var icon_de33153a911ca6c54f93ffaf69f66d7c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_ee36c8365eb1b603172c2e7f6a6aeaf2.setIcon(icon_de33153a911ca6c54f93ffaf69f66d7c);
+        
+    
+        var popup_4eaf1b50aab71ea3ee23db2bdb9383a3 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_1f1eb82ce743c21461b7ce9b89b7ab51 = $(`<div id="html_1f1eb82ce743c21461b7ce9b89b7ab51" style="width: 100.0%; height: 100.0%;"><b>Pepi's Bar & Restaurant</b><br>Village; classic Austrian après; 5-8 PM</div>`)[0];
+                popup_4eaf1b50aab71ea3ee23db2bdb9383a3.setContent(html_1f1eb82ce743c21461b7ce9b89b7ab51);
+            
+        
+
+        marker_ee36c8365eb1b603172c2e7f6a6aeaf2.bindPopup(popup_4eaf1b50aab71ea3ee23db2bdb9383a3)
+        ;
+
+        
+    
+    
+            var marker_fb52002256f53f9ca7aff2ae5e2e5d10 = L.marker(
+                [39.639, -106.3725],
+                {}
+            ).addTo(map_75fd4c82bbae01692f5415e598697ee9);
+        
+    
+            var icon_7d7bc338727780a17b64232ec59cc7f1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_fb52002256f53f9ca7aff2ae5e2e5d10.setIcon(icon_7d7bc338727780a17b64232ec59cc7f1);
+        
+    
+        var popup_8b2bec8404b9c8f4ab2531a9f3b3fd4e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_5c156fb0403cf01edd170a6c1362d16c = $(`<div id="html_5c156fb0403cf01edd170a6c1362d16c" style="width: 100.0%; height: 100.0%;"><b>10th Mountain Whiskey & Spirit Co.</b><br>Village; tasting room & cocktails; 5-8 PM</div>`)[0];
+                popup_8b2bec8404b9c8f4ab2531a9f3b3fd4e.setContent(html_5c156fb0403cf01edd170a6c1362d16c);
+            
+        
+
+        marker_fb52002256f53f9ca7aff2ae5e2e5d10.bindPopup(popup_8b2bec8404b9c8f4ab2531a9f3b3fd4e)
+        ;
+
+        
+    
+    
+            var marker_8b2fcb3c47d10759aa48f16c138bbfc1 = L.marker(
+                [39.6392, -106.3728],
+                {}
+            ).addTo(map_75fd4c82bbae01692f5415e598697ee9);
+        
+    
+            var icon_ebce9493451d997b0a7942947bd59357 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_8b2fcb3c47d10759aa48f16c138bbfc1.setIcon(icon_ebce9493451d997b0a7942947bd59357);
+        
+    
+        var popup_398665f81c298ba9e3a4af13620d00e2 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d47bc1e13569b1d41988141489bf2384 = $(`<div id="html_d47bc1e13569b1d41988141489bf2384" style="width: 100.0%; height: 100.0%;"><b>Root & Flower</b><br>Village; wine bar & small bites; 5-8 PM</div>`)[0];
+                popup_398665f81c298ba9e3a4af13620d00e2.setContent(html_d47bc1e13569b1d41988141489bf2384);
+            
+        
+
+        marker_8b2fcb3c47d10759aa48f16c138bbfc1.bindPopup(popup_398665f81c298ba9e3a4af13620d00e2)
+        ;
+
+        
+    
+    
+            var marker_22831fdae57df4ce53dbcbd9b9bd4cde = L.marker(
+                [39.6388, -106.3732],
+                {}
+            ).addTo(map_75fd4c82bbae01692f5415e598697ee9);
+        
+    
+            var icon_c34b59f2b4554425cea6e306e51d4a66 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_22831fdae57df4ce53dbcbd9b9bd4cde.setIcon(icon_c34b59f2b4554425cea6e306e51d4a66);
+        
+    
+        var popup_a6e08f493d602a86c2b9aecc8d78de52 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_24591fcf9d35c77b989ec57ecf6fb693 = $(`<div id="html_24591fcf9d35c77b989ec57ecf6fb693" style="width: 100.0%; height: 100.0%;"><b>Gambit Bar @ The Sebastian</b><br>Village; lounge & live music; 5-8 PM</div>`)[0];
+                popup_a6e08f493d602a86c2b9aecc8d78de52.setContent(html_24591fcf9d35c77b989ec57ecf6fb693);
+            
+        
+
+        marker_22831fdae57df4ce53dbcbd9b9bd4cde.bindPopup(popup_a6e08f493d602a86c2b9aecc8d78de52)
+        ;
+
+        
+    
+</script>
+</html>
